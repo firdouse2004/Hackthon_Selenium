@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T15:42:59 IST" name="Suite" finished-at="2026-03-17T15:43:17 IST" duration-ms="17923">
+    <groups>
+    </groups>
+    <test started-at="2026-03-17T15:42:59 IST" name="Test" finished-at="2026-03-17T15:43:17 IST" duration-ms="17923">
+      <class name="com.profile.tests.ProfileTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:42:59 IST" name="setUp" finished-at="2026-03-17T15:43:05 IST" duration-ms="6360" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="goHome()[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:06 IST" name="goHome" finished-at="2026-03-17T15:43:06 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goHome -->
+        <test-method signature="testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:06 IST" name="testProfileStatus_Four" description="Validate status for four Excel rows" data-provider="fourUsers" finished-at="2026-03-17T15:43:07 IST" duration-ms="1076" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2 Years]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[25]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Advanced]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Full-Stack Builder]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProfileStatus_Four -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:07 IST" name="takeScreenshot" finished-at="2026-03-17T15:43:08 IST" duration-ms="1147" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProfileStatus_Four status=SUCCESS method=ProfileTest.testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method is-config="true" signature="goHome()[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:08 IST" name="goHome" finished-at="2026-03-17T15:43:09 IST" duration-ms="517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goHome -->
+        <test-method signature="testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:09 IST" name="testProfileStatus_Four" description="Validate status for four Excel rows" data-provider="fourUsers" finished-at="2026-03-17T15:43:10 IST" duration-ms="844" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[4 Years]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[15]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Advanced]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Veteran Web Developer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProfileStatus_Four -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:10 IST" name="takeScreenshot" finished-at="2026-03-17T15:43:10 IST" duration-ms="615" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProfileStatus_Four status=SUCCESS method=ProfileTest.testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method is-config="true" signature="goHome()[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:10 IST" name="goHome" finished-at="2026-03-17T15:43:11 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goHome -->
+        <test-method signature="testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:11 IST" name="testProfileStatus_Four" description="Validate status for four Excel rows" data-provider="fourUsers" finished-at="2026-03-17T15:43:12 IST" duration-ms="1651" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3 Years]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Proficient]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Full-Stack Builder]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProfileStatus_Four -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:12 IST" name="takeScreenshot" finished-at="2026-03-17T15:43:13 IST" duration-ms="614" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProfileStatus_Four status=SUCCESS method=ProfileTest.testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method is-config="true" signature="goHome()[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:13 IST" name="goHome" finished-at="2026-03-17T15:43:13 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goHome -->
+        <test-method signature="testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:13 IST" name="testProfileStatus_Four" description="Validate status for four Excel rows" data-provider="fourUsers" finished-at="2026-03-17T15:43:14 IST" duration-ms="1210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5+ Years]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[20]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Expert]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Veteran Full-Stack Builder]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProfileStatus_Four -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:14 IST" name="takeScreenshot" finished-at="2026-03-17T15:43:15 IST" duration-ms="508" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProfileStatus_Four status=SUCCESS method=ProfileTest.testProfileStatus_Four(java.lang.String,int,int,java.lang.String,java.lang.String)[pri:0, instance:com.profile.tests.ProfileTest@38425407] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.profile.tests.ProfileTest@38425407]" started-at="2026-03-17T15:43:15 IST" name="tearDown" finished-at="2026-03-17T15:43:17 IST" duration-ms="1874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.profile.tests.ProfileTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
